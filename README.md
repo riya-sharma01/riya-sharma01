@@ -1,74 +1,118 @@
-# Hi, I'm Riya Sharma 👋
+# Riya Sharma
 
-### Software Engineer | B.Tech CSE @ NIT Manipur (2027)
+<p align="center">
+  <strong>Software Engineer · Backend & Full-Stack Development</strong><br/>
+  B.Tech CSE @ NIT Manipur · 2027
+</p>
 
-I enjoy solving challenging problems and building practical software products. My interests include backend development, full-stack engineering, and data structures & algorithms.
-
-- 🔭 Currently building **Mindspace**, a personal knowledge management platform.
-- 🌱 Strengthening my skills in **Java, Spring Boot, DSA, and system design**.
-- 💻 Previously worked as a **Software Engineering Intern at Siemens Digital Industries Software**.
-- 🧩 Interested in building scalable applications and contributing to open-source projects.
-- 🤝 Open to **Software Engineering opportunities and open-source collaboration**.
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-|---|---|---|
-| [Calculon](https://github.com/riya-sharma01/Calculon) | Interactive mathematics learning platform featuring 900+ questions, progress tracking, achievements, and leaderboards. | Java, Spring Boot, React, MySQL, D3.js |
-| Mindspace | Personal knowledge management PWA with bookmarks, notes, project organization, and offline capture/sync. | Next.js, TypeScript, Supabase, PostgreSQL, IndexedDB |
-| [TypeFight](https://github.com/riya-sharma01/TypeFight) | Browser-based typing race game with WPM tracking and multiple typing challenges. | JavaScript, HTML, CSS |
-| [JobApplyAgent](https://github.com/riya-sharma01/JobApplyAgent) | AI-assisted job application toolkit covering resume assessment, job matching, interview preparation, and tracking. | Python, AI tools |
+<p align="center">
+  <a href="https://riya-portfolio-chi-one.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/riyasharma04">LinkedIn</a> ·
+  <a href="https://github.com/riya-sharma01">GitHub</a>
+</p>
 
 ---
 
-### 🛠️ Tech Stack
+I build software products, work through challenging algorithmic problems, and enjoy exploring how applications are designed and engineered.
 
-**Languages**
-
-Java · Python · JavaScript · SQL
-
-**Backend & Databases**
-
-Spring Boot · REST APIs · MySQL · PostgreSQL · Supabase
-
-**Frontend & Tools**
-
-React · Next.js · HTML · CSS · Git · GitHub · Linux
-
-**Core Computer Science**
-
-Data Structures & Algorithms · OOP · DBMS · Computer Networks
+Currently focused on **Java, Spring Boot, Data Structures & Algorithms, and System Design**.
 
 ---
 
-### 💼 Experience
+## Featured Projects
 
-**Software Engineering Intern — Siemens Digital Industries Software**
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Calculon
+
+<a href="https://github.com/riya-sharma01/Calculon">
+<img src="assets/calculon.webp" width="100%" alt="Calculon mathematics learning platform"/>
+</a>
+
+An interactive mathematics learning platform featuring 900+ questions across six domains, with progress tracking, achievements and leaderboards.
+
+**Java · Spring Boot · React · MySQL · D3.js**
+
+[Repository ↗](https://github.com/riya-sharma01/Calculon)
+
+</td>
+<td width="50%" valign="top">
+
+### Mindspace
+
+<img src="assets/mindspace.webp" width="100%" alt="Mindspace knowledge management dashboard"/>
+
+A personal knowledge management platform for capturing, organizing and rediscovering saved content, with bookmarks, notes, projects and offline support.
+
+**Next.js · TypeScript · Supabase · PostgreSQL · IndexedDB**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### TypeFight
+
+<a href="https://github.com/riya-sharma01/TypeFight">
+<img src="assets/typefight.webp" width="100%" alt="TypeFight V5 gameplay results"/>
+</a>
+
+A browser-based typing game that turns typing practice into competitive boxing-inspired gameplay, with live WPM, accuracy and performance tracking.
+
+**JavaScript · HTML · CSS**
+
+[Repository ↗](https://github.com/riya-sharma01/TypeFight)
+
+</td>
+<td width="50%" valign="top">
+
+### What I build
+
+- Full-stack web applications
+- Backend services and REST APIs
+- Interactive learning experiences
+- Productivity and knowledge-management tools
+
+</td>
+</tr>
+</table>
+
+---
+
+## Experience
+
+**Software Engineering Intern · Siemens Digital Industries Software**
 
 *May 2026 – July 2026*
 
 - Automated Aprisa regression testing workflows across 66 test cases using Python.
-- Worked on failure analysis, configuration validation, and test automation scripts.
-- Used Jira and Confluence for issue tracking and documentation.
+- Worked on failure analysis, configuration validation and test automation scripts.
+- Used Jira and Confluence for issue tracking and technical documentation.
 
 ---
 
-### 🏆 Competitive Programming
+## Competitive Programming
 
-- LeetCode Guardian
-- Contest rating: 2395
-- Top 0.34% (at the time of my recorded profile statistics)
-
----
-
-### 🌐 Connect With Me
-
-- **Portfolio:** [riya-portfolio-chi-one.vercel.app](https://riya-portfolio-chi-one.vercel.app/)
-- **LinkedIn:** [linkedin.com/in/riyasharma04](https://www.linkedin.com/in/riyasharma04)
-- **GitHub:** [github.com/riya-sharma01](https://github.com/riya-sharma01)
+<p align="center">
+  <img src="https://img.shields.io/badge/LeetCode-Guardian-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Contest_Rating-2395-2E8B57?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Top_Rank-0.34%25-6C63FF?style=for-the-badge"/>
+</p>
 
 ---
 
-*Always learning, building, and improving — one problem at a time.*
+## Technical Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,js,html,css,spring,react,nextjs,mysql,postgres,supabase,git,github,linux&perline=7"/>
+</p>
+
+**Core CS:** Data Structures & Algorithms · Object-Oriented Programming · DBMS · Computer Networks
+
+---
+
+<p align="center">
+  <i>Learning continuously. Building thoughtfully. Solving relentlessly.</i>
+</p>
